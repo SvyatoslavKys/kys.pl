@@ -1,0 +1,4 @@
+# Skopiuj ten plik jako `.dev.vars` i zmień obie wartości.
+# `.dev.vars` nie trafia do Git.
+ADMIN_PASSWORD=change-me-locally
+SESSION_SECRET=replace-with-a-long-random-value-at-least-32-characters
